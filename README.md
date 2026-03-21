@@ -64,7 +64,7 @@ This leads to:
 - **Higher Accuracy:** Translations are more precise and use the correct terminology for your specific domain.
 - **Improved Context Consistency:** Tranlation results remains consistent across your translation projects of the same context.
 
-For example, providing `"industry:fashion"` ensures that terms are translated with the correct nuance for the fashion industry. For your convenience, we have pre-defined [80+ context tags](https://docs.google.com/document/d/1YTqTT43a7B49ea20dczJ-xZm687PJfxQd7VkUg97LPI/edit?pli=1&tab=t.0) for your reference.
+For example, providing `"industry:fashion"` ensures that terms are translated with the correct nuance for the fashion industry. For your convenience, we’ve pre-defined <a href="https://docs.google.com/document/d/1YTqTT43a7B49ea20dczJ-xZm687PJfxQd7VkUg97LPI/edit?pli=1&tab=t.0" target="_blank" rel="noopener noreferrer">80+ context tags</a> for reference.
 
 ---
 
@@ -336,7 +336,7 @@ We have provided scripts in Python and Javascript to help you interact with the 
 
 ## Supported Languages
 
-We proudly support 60+ languages and their variants for translation, subtitle removal and voice dubbing. More langugages can be added upon request.
+We proudly support 60+ languages and their variants for translation, subtitle removal and voice dubbing. Additional languages can be added upon request.
 
 ```Arabic (Egypt)
 Arabic (Saudi Arabia)
