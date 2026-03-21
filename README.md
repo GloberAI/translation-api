@@ -64,7 +64,7 @@ This leads to:
 - **Higher Accuracy:** Translations are more precise and use the correct terminology for your specific domain.
 - **Improved Context Consistency:** Tranlation results remains consistent across your translation projects of the same context.
 
-For example, providing `"industry:fashion"` ensures that terms are translated with the correct nuance for the fashion industry.
+For example, providing `"industry:fashion"` ensures that terms are translated with the correct nuance for the fashion industry. For your convenience, we have pre-defined [80+ context tags](https://docs.google.com/document/d/1YTqTT43a7B49ea20dczJ-xZm687PJfxQd7VkUg97LPI/edit?pli=1&tab=t.0) for your reference.
 
 ---
 
@@ -332,6 +332,67 @@ We have provided scripts in Python and Javascript to help you interact with the 
 - [Python Scripts](./python/README.md)
 - [Javascript Scripts](./javascript/README.md)
 
+---
+
+## Supported Languages
+
+We proudly support 60+ languages and their variants for translation, subtitle removal and voice dubbing. More langugages can be added upon request.
+
+```Arabic (Egypt)
+Arabic (Saudi Arabia)
+Bengali (India)
+Bulgarian (Bulgaria)
+Catalan (Spain)
+Croatian (Croatia)
+Czech (Czechia)
+Danish (Denmark)
+Dutch (Netherlands)
+Estonian (Estonia)
+Farsi (Iran)
+Filipino (Philippines)
+Finnish (Finland)
+French (Canada)
+French (France)
+German (Germany)
+Greek (Greece)
+Gujarati (India)
+Hebrew (Israel)
+Hindi (India)
+Hungarian (Hungary)
+Indonesian (Indonesia)
+Italian (Italy)
+Japanese (Japan)
+Kannada (India)
+Korean (South Korea)
+Latvian (Latvia)
+Lithuanian (Lithuania)
+Malayalam (India)
+Mandarin (China)
+Mandarin (Taiwan)
+Marathi (India)
+Norwegian (Norway)
+Polish (Poland)
+Portuguese (Brazil)
+Portuguese (Portugal)
+Punjabi (India)
+Romanian (Romania)
+Russian (Russia)
+Serbian (Serbia)
+Slovak (Slovakia)
+Slovenian (Slovenia)
+Spanish (Mexico)
+Swahili (Kenya)
+Swahili (Tanzania)
+Swedish (Sweden)
+Tamil (India)
+Telugu (India)
+Thai (Thailand)
+Turkish (Turkey)
+Ukrainian (Ukraine)
+Urdu (Pakistan)
+Vietnamese (Vietnam)
+Zulu (South Africa)
+```
 ---
 
 ## Contact Us
